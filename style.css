@@ -1,0 +1,43 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: sans-serif;
+    background-color: #f7f7f7;
+}
+
+.counter-container {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    text-align: center;
+    width: 250px;
+}
+
+#countDisplay {
+    font-size: 3rem;
+    margin: 1rem 0;
+    font-weight: bold;
+}
+
+.button-group {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+button {
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background: #eee;
+    transition: background 0.2s;
+}
+
+button:hover { background: #ddd; }
+#incrementBtn { background: #4caf50; color: white; }
+#decrementBtn { background: #f44336; color: white; }
